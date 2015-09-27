@@ -28,6 +28,6 @@ The next thing we tried to improve more, now good, results is to play with numbe
 
 *INSERT IMAGE 5*
 
-The results that we got had the same quality as when using 4 clusters. After this we tried increasing number of clusters to 6 to see what will happen. We got the following results:
+The results that we got had almost the same quality as when using 4 clusters. After this we tried increasing number of clusters to 6 to see what will happen. We got the following results:
 
 *INSERT IMAGE 6*
