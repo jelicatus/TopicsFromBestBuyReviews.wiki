@@ -12,8 +12,12 @@ INSERT IMAGE 2
 
 As you can see, the results did not significantly improve (everything seems to be almost the same).
 
-After changing search parameters to return only products with 300+ reviews, we choose Apple - $10 iTunes Gift Cards (3-Pack) and the result was the following:
+After changing search parameters to return only products with 300+ reviews, we chose Apple - $10 iTunes Gift Cards (3-Pack) and the result was the following:
 
-INSERT IMAGE 3
+*INSERT IMAGE 3*
 
-As you can see, the results significantly improved. You can see clearly that
+As you can see, the results significantly improved. You can see clearly that the first topic (cloud) is about the product being the perfect gift for family members, second topic is about paying, while third and especially fourth topic are still vague. We could day that the third one is about Itunes and apple store and that the forth one is about gift cards and impressions about them, but it is still not so clear.
+
+That is why it was decided to increase number of words shown per topic, and instead of 15, we will show 20 words per topic hoping that is will give us more clue about the topics that were not so obvious. After doing this, the results were the following: 
+
+*INSERT IMAGE 4*
