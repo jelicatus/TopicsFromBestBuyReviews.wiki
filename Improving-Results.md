@@ -34,6 +34,6 @@ The results that we got had almost the same quality as when using 4 clusters. Af
 
 The results got worse, so it was decided to keep 4 clusters as optimal number of clusters.
  
-Last thing we are going to try to get better results when it comes to topics modelling is to change method used for it. We switched NMF with LDA method according to recommendation from [this jml tutorial](http://web.engr.illinois.edu/~mqian2/upload/projects/java/JML/Tutorial-JML.pdf). The results we got were the following:   
+Last thing we are going to try to get better results when it comes to topics modelling is to change method used for it. We switched NMF with LDA (Latent Dirichlet Allocation) method according to recommendation from [this jml tutorial](http://web.engr.illinois.edu/~mqian2/upload/projects/java/JML/Tutorial-JML.pdf). The results we got were the following:
 
 *INSERT IMAGE 7*
