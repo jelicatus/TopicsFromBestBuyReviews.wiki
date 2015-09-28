@@ -31,3 +31,9 @@ The next thing we tried to improve more, now good, results is to play with numbe
 The results that we got had almost the same quality as when using 4 clusters. After this we tried increasing number of clusters to 6 to see what will happen. We got the following results:
 
 *INSERT IMAGE 6*
+
+The results got worse, so it was decided to keep 4 clusters as optimal number of clusters.
+ 
+Since one topics has some of key words that appear in product name, it was decided to add those to the list of stop words, so we could see how and will the results change. After changing this, we got the following results: 
+
+*INSERT IMAGE 7*
