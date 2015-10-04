@@ -1,9 +1,9 @@
 Since after researching the jml library, from it's documentation, we was found out that it has been completely replaced with LAML library, which is 3 times faster, to improve preformance we replaced JML library with LAML.
-With nmf library we got the following results for product with 20 093 customer reviews concerning time needed to perform: 
+With nmf library we got the following results concerning time needed to perform: 
 
 ![](https://github.com/jelicatus/TopicsFromBestBuyReviews/blob/master/bestbuytopicreviews/resources/public/img/cmdimage1.PNG)
 
-When it was switched to laml library the results concerning performance improved:
+When it was switched to laml library and for the same product the results concerning performance improved:
 
 ![](https://github.com/jelicatus/TopicsFromBestBuyReviews/blob/master/bestbuytopicreviews/resources/public/img/cmdimage2.PNG)
 
