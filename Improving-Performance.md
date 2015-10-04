@@ -1,10 +1,37 @@
-Since it was noticed if we take 300+ reviews that the calculation last approximately 4-5 minutes, we first tried first to "improve" speed by lowering number of reviews to 200, and we will keep the this number of reviews if it doesn't "spoil" the results. 
-The results were the following:
-
-*COMMENT RESULTS AND PUT SCREENSHOTS*
-
 Since after researching the jml library, from it's documentation, we was found out that it has been completely replaced with LAML library, which is 3 times faster, to improve preformance we replaced JML library with LAML.
-We got... 
+With nmf library we got the following results for product with 20 093 customer reviews concerning time needed to perform: 
 
+![](https://github.com/jelicatus/TopicsFromBestBuyReviews/blob/master/bestbuytopicreviews/resources/public/img/cmdimage1.PNG)
 
-For measuring performance we used (criterium library)[https://github.com/hugoduncan/criterium].
+When it was switched to laml library the results concerning performance improved:
+
+![](https://github.com/jelicatus/TopicsFromBestBuyReviews/blob/master/bestbuytopicreviews/resources/public/img/cmdimage2.PNG)
+
+But results we got we really strange:
+
+![](https://github.com/jelicatus/TopicsFromBestBuyReviews/blob/master/bestbuytopicreviews/resources/public/img/laml-strange.PNG)
+
+Which doesn't make any sense, so we switched back to jml library.
+
+For measuring performance we used (criterium library)[https://github.com/hugoduncan/criterium]. The results we got were the following: 
+
+## products.clj
+
+### searchforproducts function
+
+*INSERT IMAGE*
+
+## reviews.clj
+
+### tf-idf function
+
+*INSERT IMAGE*
+
+### remove-words-from-sentence function
+
+*INSERT IMAGE*
+
+### get-reviews function
+
+*INSERT IMAGE*
+
