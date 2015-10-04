@@ -13,7 +13,7 @@ But results we got we really strange:
 
 Which doesn't make any sense, so we switched back to jml library.
 
-For measuring performance we used (criterium library)[https://github.com/hugoduncan/criterium] . The results we got were the following: 
+For measuring performance we used [criterium library](https://github.com/hugoduncan/criterium). The results we got were the following: 
 
 ## products.clj
 
