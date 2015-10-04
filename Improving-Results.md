@@ -12,7 +12,7 @@ After firstly expanding the set of stop words, which initially contained 496 wor
 
 As you can see, the results did not significantly improve (everything seems to be almost the same).
 
-After changing search parameters to return only products with 300+ reviews, we chose Apple - $10 iTunes Gift Cards (3-Pack) and the result was the following:
+After changing search parameters to return only products with 300+ reviews, we chose Apple - $10 iTunes Gift Cards (3-Pack) which has 20 093 customer reviews and the result was the following:
 
 ![](https://github.com/jelicatus/TopicsFromBestBuyReviews/blob/master/bestbuytopicreviews/resources/public/img/image3.PNG)
 
