@@ -29,7 +29,7 @@ For measuring performance we used [criterium library](https://github.com/hugodun
 
 ### remove-words-from-sentence function
 
-https://github.com/jelicatus/TopicsFromBestBuyReviews/blob/master/bestbuytopicreviews/resources/public/img/reviewRemoveForbiddenWords.PNG
+![](https://github.com/jelicatus/TopicsFromBestBuyReviews/blob/master/bestbuytopicreviews/resources/public/img/reviewRemoveForbiddenWords.PNG)
 
 ### get-reviews function
 
