@@ -31,6 +31,10 @@ For measuring performance we used [criterium library](https://github.com/hugodun
 
 ![](https://github.com/jelicatus/TopicsFromBestBuyReviews/blob/master/bestbuytopicreviews/resources/public/img/reviewRemoveForbiddenWords.PNG)
 
+### get-reviews-body
+
+![](https://github.com/jelicatus/TopicsFromBestBuyReviews/blob/master/bestbuytopicreviews/resources/public/img/reviewsReviewsBody.PNG)
+
 ### get-reviews function
 
 When it comes to get-reviews function, it was impossible to measure performance for it, because it takes too long (waited more than 1 hour and it was still not finished) for a product that has 81 reviews. First it was tried for a product that had 2041 reviews, but it was noticed it will take a while, but when it was seen that even for a product with significantly smaller number of reviews, we came to conclusion that it is useless trying.
