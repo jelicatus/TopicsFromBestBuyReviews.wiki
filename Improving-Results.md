@@ -33,3 +33,7 @@ The results that we got had almost the same quality as when using 4 clusters. Af
 ![](https://github.com/jelicatus/TopicsFromBestBuyReviews/blob/master/bestbuytopicreviews/resources/public/img/image6.PNG)
 
 The results got worse, so it was decided to keep 4 clusters as optimal number of clusters.
+
+## Conclusion
+
+As this analysis showed - results will be better with greater number of reviews (preferably more than 10000 reviews). 
